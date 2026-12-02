@@ -1,6 +1,10 @@
 # FROSTHOLD GARDEN — Water Beats Frost
 
-A gardening game for the make.fun bounty `best-gardening-game-20261201-2200`.
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Jennah4646/best-gardening-game-20261201-2200-entry/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Jennah4646/best-gardening-game-20261201-2200-entry/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
+A gardening game for the make.fun bounty `best-gardening-game-20261201-2200` — see the bounty at https://make.fun/bounty/best-gardening-game-20261201-2200.
 You are the keeper of the last warm garden before winter. Plant carrots,
 tomatoes, sunflowers and pumpkins; water them so their soil stays moist
 between days; harvest them for coins — and hold back the frost line that
